@@ -1,16 +1,9 @@
-!(/images/ed-title.png?aspect=2&noflow=true&width=1.33)
+##   Hello World!
 
+#  *I'm Merouan*
 
-##   Hi there, 
+##   • Full Stack Developer
+##   • SEO Specialist
 
-#  *I'm Ed H*
-
-##   • Software Engineer
-##   • Digital Designer
-
-
-
-
-
-### Welcome to ED-Linux 1.0 LTS
-### →→ Scroll or type "help" to get started
+### Welcome to Merouan-OS 1.0
+### →→ Type "help" to get started
