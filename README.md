@@ -30,7 +30,7 @@ Bienvenue sur le dépôt de mon portfolio personnel. Je suis un **Développeur F
 - **Description :** Application de suivi et de conversion des taux de change financiers.
 
 ## 📈 Statistiques SEO
-J'ai réussi à augmenter le trafic organique de mes projets de 0 à plus de 6 000 visites par mois en utilisant des stratégies SEO avancées.
+J'ai réussi à augmenter le trafic organique de mes projets de 0 à plus de 3 000 visites par mois en utilisant des stratégies SEO avancées.
 
 ## 📂 Structure du Projet
 - `index.html` : Fichier principal du portfolio.
