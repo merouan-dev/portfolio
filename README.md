@@ -15,7 +15,7 @@ Bienvenue sur le dépôt de mon portfolio personnel. Je suis un **Développeur F
 ## 🌟 Projets Principaux
 
 ### 1. Site Web Optimisé SEO
-- **Description :** Gestion d'un site générant plus de 6 000 visites mensuelles.
+- **Description :** Gestion d'un site générant plus de 3 000 visites mensuelles.
 - **Tech :** WordPress, SEO, Analyse de données.
 
 ### 2. Carte Météo du Maroc
