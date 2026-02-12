@@ -2,8 +2,9 @@
 
 Bienvenue sur le dépôt de mon portfolio personnel. Je suis un **Développeur Full Stack** et **Spécialiste SEO** passionné par la création de solutions web innovantes et performantes.
 
-![Aperçu du Portfolio](src/img/ass.png)
-*Note : L'image ci-dessus est une démonstration d'un de mes projets phares (Tableau de Bord Assurance).*
+![Aperçu du Portfolio][(src/img/ass.png](https://github.com/merouan-dev/portfolio/blob/main/src/img/mr.png?raw=true))
+
+LINK : https://merouan.vercel.app/
 
 ## 🛠️ Technologies Utilisées
 
