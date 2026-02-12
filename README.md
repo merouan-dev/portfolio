@@ -1,25 +1,45 @@
-# Retro Computer Personal Website
+# 🚀 Portfolio de Merouan Errachidi
 
-https://edh.dev/ (formerly edwardh.io)
+Bienvenue sur le dépôt de mon portfolio personnel. Je suis un **Développeur Full Stack** et **Spécialiste SEO** passionné par la création de solutions web innovantes et performantes.
 
-This was a project I built for fun over one of my uni breaks, built in TypeScript and THREE.js, it contains a number of nifty features such as:
-- 3D retro computer that you can interact with
-- very simple UNIX shell implementation
-- files system implementation
-- markdown interpreter and renderer
-- text layout engine
+![Aperçu du Portfolio](src/img/ass.png)
+*Note : L'image ci-dessus est une démonstration d'un de mes projets phares (Tableau de Bord Assurance).*
 
-![Image of website](https://edh.dev/icon/og-img1.png)
+## 🛠️ Technologies Utilisées
 
-## Build Instructions 
-``` bash
-# Install dependencies (only the first time)
-npm install
+- **Frontend :** HTML5, CSS3, JavaScript (ES6+), Three.js, React.js, Bootstrap.
+- **Backend :** PHP, Laravel, MySQL, PostgreSQL.
+- **Outils & Automation :** n8n, WordPress, Cloud Server Management (CyberPanel).
+- **SEO :** Google Analytics, Search Console, Bing Webmaster Tools.
 
-# Run the local server at localhost:1234
-npm run dev
+## 🌟 Projets Principaux
 
-# Build for production in the dist/ directory
-npm run build
-```
+### 1. Site Web Optimisé SEO
+- **Description :** Gestion d'un site générant plus de 6 000 visites mensuelles.
+- **Tech :** WordPress, SEO, Analyse de données.
 
+### 2. Carte Météo du Maroc
+- **Description :** Une application interactive affichant la météo en temps réel pour toutes les villes marocaines.
+- **Lien :** [Voir sur GitHub](https://github.com/merouan-dev/morocco-weather-map)
+
+### 3. Tableau de Bord Assurance
+- **Description :** Un système complet de gestion de données d'assurance avec visualisation de statistiques.
+- **Tech :** Laravel, PHP, MySQL, Bootstrap.
+
+### 4. Gestion Taux (Change)
+- **Description :** Application de suivi et de conversion des taux de change financiers.
+
+## 📈 Statistiques SEO
+J'ai réussi à augmenter le trafic organique de mes projets de 0 à plus de 6 000 visites par mois en utilisant des stratégies SEO avancées.
+
+## 📂 Structure du Projet
+- `index.html` : Fichier principal du portfolio.
+- `src/` : Contient les scripts (`main.ts`), les styles et les images.
+- `public/` : Ressources statiques.
+
+## 📧 Contact
+- **Email :** Marouann032@gmail.com
+- **GitHub :** [@merouan-dev](https://github.com/merouan-dev)
+
+---
+© 2026 Merouan Errachidi. Développé avec passion.
