@@ -2,7 +2,7 @@
 
 Bienvenue sur le dépôt de mon portfolio personnel. Je suis un **Développeur Full Stack** et **Spécialiste SEO** passionné par la création de solutions web innovantes et performantes.
 
-![Aperçu du Portfolio][(src/img/ass.png](https://github.com/merouan-dev/portfolio/blob/main/src/img/mr.png?raw=true))
+<img width="1879" height="926" alt="image" src="https://github.com/merouan-dev/portfolio/blob/main/src/img/mr.png" />
 
 LINK : https://merouan.vercel.app/
 
